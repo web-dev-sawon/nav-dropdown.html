@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   
+    <title>nav project</title>
+    <style>
+       body{
+        margin: 0%;
+        font-family: Arial, Helvetica, sans-serif;
+        height: 200vh;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+       }
+       nav{
+        margin: 10px;
+        padding: 10px 30px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 12px;
+        box-shadow: 0 8px 32px 0 rgba(0,0,0,0.2);
+       }
+       .logo{
+        font-size: 22px;
+        font-weight: bold;
+        color: white;
+       }
+       ul{
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+       }
+       ul li{
+        margin: 0 12px;
+       }
+       ul li a{
+        text-decoration: none;
+        color: white;
+        padding: 8px;
+        position: relative;
+       }
+       ul li a::after{
+        content: "";
+        position: absolute;
+        width: 0%;
+        height: 2px;
+        left: 0;
+        bottom: 0;
+        background: white;
+        transition: 0.4s;
+       }
+       ul li a:hover::after{
+       width: 100%;
+       }
+       
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">7TH Class SAWON</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</html>
